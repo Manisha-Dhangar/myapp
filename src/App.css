@@ -1,0 +1,17 @@
+#div1{
+    height: 50px;
+    width: 250px;
+    
+    text-align: center;
+  
+}
+#div3{
+    height: 100px;
+    width: 100px;
+    border:2px solid black;
+    margin: 40px;
+    text-align: center;
+}
+button{
+    margin-top: 60px;
+}
