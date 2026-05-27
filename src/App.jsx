@@ -11,6 +11,9 @@ class App extends React.Component{
       editindex:null
       };
   }
+  cheakdouble=()=>{
+    let data=this.input.current.value;
+  }
   addTask =()=>{
     let data =this.input.current.value;
     if(data){
